@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "478127135379",
+    "project_id": "zaypos-233ad",
+    "storage_bucket": "zaypos-233ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478127135379:android:9ec0dddb8f0a637c730b66",
+        "android_client_info": {
+          "package_name": "com.example.zaykapos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkiYupmlTl2WfpGE3Ez71tIGliGqdqqRY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
